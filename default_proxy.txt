@@ -17,7 +17,6 @@
 +.minecraftshop.com
 +.mojang.com
 +.duolingo.com
-+.duolingo.cn
 +.msn.com
 +.office.com
 +.office.net

@@ -1,5 +1,4 @@
 +.synology.me
 +.xiaomi.com
 +.mi.com
-dns.weixin.qq.com.cn
-
++.qq.com
